@@ -1,0 +1,17 @@
+.button {
+   display: inline-block;
+   font-size: 18px;
+   line-height: 30px;
+   text-align: center;
+   padding: 8px 25px;
+   background: #00c7be;
+   color: inherit;
+   border-radius: 12px;
+   margin-top: auto;
+   width: 300px;
+   max-width: 100%;
+   border: none;
+   text-decoration: none;
+   cursor: pointer;
+   box-sizing: border-box;
+}
